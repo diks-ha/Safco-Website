@@ -16,10 +16,10 @@ export const industryData = {
     name: "Ecommerce & Logistics",
     title: "Packaging Solutions Engineered For Modern Commerce",
     description:
-      "Manufacturing high-quality food delivery bags and custom tote bags for businesses, brands, restaurants, and retailers with scalable production and customized designs.",
+      "Manufacturing high-quality paper bags and custom tote bags for businesses, brands, restaurants, and retailers with scalable production and customized designs.",
 
     fullDescription:
-      "Safco manufactures durable food delivery bags and custom tote bags designed for restaurants, food delivery businesses, retailers, and brands. Our products combine practical functionality, reliable construction, and custom branding to meet diverse business requirements.",
+      "Safco manufactures durable paper bags and custom tote bags designed for restaurants, food delivery businesses, retailers, and brands. Our products combine practical functionality, reliable construction, and custom branding to meet diverse business requirements.",
 
     applications: [
       "Quick Commerce Deliveries",
@@ -52,10 +52,10 @@ export const industryData = {
     title: "Sustainable Packaging For Premium Retail Experiences",
 
     description:
-      "Custom food delivery bags and tote bags manufactured to match your brand identity, product requirements, and business needs.",
+      "Custom paper bags and tote bags manufactured to match your brand identity, product requirements, and business needs.",
 
     fullDescription:
-      "From restaurants and food delivery businesses to retail brands, Safco manufactures durable food delivery bags, custom tote bags, and branded bag solutions designed to meet diverse business requirements.",
+      "From restaurants and food delivery businesses to retail brands, Safco manufactures durable paper bags, custom tote bags, and branded bag solutions designed to meet diverse business requirements.",
 
     applications: [
       "Fashion Retail",
@@ -124,10 +124,10 @@ export const industryData = {
     title: "Industrial Packaging Built For High-Volume Distribution",
 
     description:
-      "Custom food delivery bags and tote bags manufactured for restaurants, retailers, brands, and businesses across India.",
+      "Custom paper bags and tote bags manufactured for restaurants, retailers, brands, and businesses across India.",
 
     fullDescription:
-      "We manufacture durable food delivery bags and custom tote bags for restaurants, retailers, brands, and businesses, with flexible options for size, material, printing, and branding.",
+      "We manufacture durable paper bags and custom tote bags for restaurants, retailers, brands, and businesses, with flexible options for size, material, printing, and branding.",
 
     applications: [
       "Food & Beverage",

@@ -61,10 +61,10 @@ export default function page() {
       <Hero2
         title={title}
         badge="ECOMMERCE & LOGISTICS"
-        description="Supporting restaurants, food delivery businesses, retailers, and brands with durable, customizable food delivery bags and tote bags manufactured to meet their specific requirements."
+        description="Supporting restaurants, food delivery businesses, retailers, and brands with durable, customizable paper bags and tote bags manufactured to meet their specific requirements."
         whatsappLink={whatsappLink}
         bulletPoint={[
-          "Food delivery bags, custom tote bags and bulk manufacturing",
+          "Paper bags, custom tote bags and bulk manufacturing",
           "Built for high-volume distribution and fulfillment",
           "Improved cargo protection, branding and operational efficiency",
         ]}

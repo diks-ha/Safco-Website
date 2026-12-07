@@ -67,7 +67,7 @@ export default function BlogsClient() {
               variants={fadeUp}
               className="text-xl text-white/70 leading-relaxed font-medium"
             >
-              Explore the latest trends in food delivery bags, custom tote bags,
+              Explore the latest trends in paper bags, custom tote bags,
               manufacturing techniques, and branded bag solutions. global
               logistics through our curated technical insights.
             </motion.p>

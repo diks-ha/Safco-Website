@@ -134,7 +134,7 @@ export default function ToteBagManufacturerDubai() {
         title={heroTitle}
         description="Safco manufactures custom canvas, jute, cotton, and non-woven tote bags for retail chains, hotels, exhibitions, and corporate gifting programmes across Dubai and the UAE. Since 2010, we've built a reputation as a reliable B2B tote bag manufacturer — producing to your exact brief in Global and exporting in bulk, so you get factory pricing, consistent quality, and reusable bags that meet Dubai's growing demand for sustainable alternatives."
         whatsappLink={whatsappLink}
-        imgUrl="/images/product_page_image.png"
+        imgUrl="/images/product_page_image_v2.png"
         bulletPoint={[]}
         imgAlt="Safco"
         

@@ -143,7 +143,7 @@ export default function AboutClient() {
               className="text-xl text-white/70 leading-relaxed max-w-2xl font-medium"
             >
               Since 2010, Safco has been a trusted manufacturer of
-              durable food delivery bags and custom tote bags for businesses
+              durable paper bags and custom tote bags for businesses
               across India.
             </motion.p>
           </motion.div>
@@ -233,7 +233,7 @@ export default function AboutClient() {
                   unwavering commitment to ethical sourcing.
                 </p>
                 <p>
-                  From food delivery bags to custom tote bags, we manufacture
+                  From paper bags to custom tote bags, we manufacture
                   practical and durable products using suitable materials and
                   reliable manufacturing processes.
                 </p>

@@ -100,10 +100,10 @@ export const libyaDelivery: LocationPageData = {
 
   title: "Delivery Bag Manufacturer in Libya | Safco",
   metaDescription:
-    "Bulk manufacturer & exporter of insulated food delivery bags, courier bags & medical sample bags to Libya. Custom branding. Get a quote today.",
+    "Bulk manufacturer & exporter of insulated paper bags, courier bags & medical sample bags to Libya. Custom branding. Get a quote today.",
   keywords: [
     "delivery bag manufacturer Libya",
-    "food delivery bags Libya",
+    "paper bags Libya",
     "courier bags Libya",
     "insulated delivery bags Tripoli",
     "custom delivery bags manufacturer",
@@ -111,7 +111,7 @@ export const libyaDelivery: LocationPageData = {
   ],
 
   eyebrow: "Delivery Bag Manufacturer for Libya",
-  heroImage: "/images/product_page_image.png",
+  heroImage: "/images/product_page_image_v2.png",
   heroImageAlt: "Delivery rider carrying a branded insulated delivery bag",
   whatsappMessage: "Hello Safco, I am interested in Delivery Bags for Libya.",
   h1Prefix: "Delivery Bag Manufacturer in",
@@ -144,7 +144,7 @@ export const libyaDelivery: LocationPageData = {
       text: "Built for couriers and delivery riders, with reinforced straps, water-resistant shells, and branding panels for large-format print or embroidery. Made in durable 300D–600D PU-coated fabric with adjustable straps for all-day wear.",
     },
     {
-      title: "Food Delivery Bags (Insulated)",
+      title: "Paper Bags (Insulated)",
       text: "Purpose-built for restaurants and food delivery operators. EVA foam or aluminium foil thermal lining keeps food hot or cold over long routes, even in peak summer heat.",
     },
     {
@@ -211,7 +211,7 @@ export const libyaTote: LocationPageData = {
   ],
 
   eyebrow: "Tote Bag Manufacturer for Libya",
-  heroImage: "/images/product_page_image.png",
+  heroImage: "/images/product_page_image_v2.png",
   heroImageAlt: "Stack of custom printed canvas and jute tote bags",
   whatsappMessage: "Hello Safco, I am interested in Tote Bags for Libya.",
   h1Prefix: "Tote Bag Manufacturer in",
@@ -295,10 +295,10 @@ export const omanDelivery: LocationPageData = {
 
   title: "Delivery Bag Manufacturer in Oman | Safco",
   metaDescription:
-    "Bulk manufacturer & exporter of insulated food delivery bags, courier bags & medical sample bags to Oman. Custom branding. Get a quote today.",
+    "Bulk manufacturer & exporter of insulated paper bags, courier bags & medical sample bags to Oman. Custom branding. Get a quote today.",
   keywords: [
     "delivery bag manufacturer Oman",
-    "food delivery bags Oman",
+    "paper bags Oman",
     "courier bags Muscat",
     "insulated delivery bags Oman",
     "custom delivery bags manufacturer",
@@ -306,7 +306,7 @@ export const omanDelivery: LocationPageData = {
   ],
 
   eyebrow: "Delivery Bag Manufacturer for Oman",
-  heroImage: "/images/product_page_image.png",
+  heroImage: "/images/product_page_image_v2.png",
   heroImageAlt: "Delivery rider in Oman carrying a branded insulated delivery bag",
   whatsappMessage: "Hello Safco, I am interested in Delivery Bags for Oman.",
   h1Prefix: "Delivery Bag Manufacturer in",
@@ -339,7 +339,7 @@ export const omanDelivery: LocationPageData = {
       text: "Built for e-commerce and quick-commerce riders and couriers, with reinforced straps, water-resistant shells, and dedicated branding panels for large-format print or embroidery. Made in durable 300D–600D PU-coated fabric with adjustable straps for all-day wear.",
     },
     {
-      title: "Food Delivery Bags (Insulated)",
+      title: "Paper Bags (Insulated)",
       text: "Purpose-built for restaurants, cloud kitchens, and food delivery platforms. EVA foam or aluminium foil thermal lining keeps food hot or cold over long routes, even in peak summer temperatures.",
     },
     {
@@ -402,7 +402,7 @@ export const omanTote: LocationPageData = {
   ],
 
   eyebrow: "Tote Bag Manufacturer for Oman",
-  heroImage: "/images/product_page_image.png",
+  heroImage: "/images/product_page_image_v2.png",
   heroImageAlt: "Stack of custom printed canvas and jute tote bags",
   whatsappMessage: "Hello Safco, I am interested in Tote Bags for Oman.",
   h1Prefix: "Tote Bag Manufacturer in",

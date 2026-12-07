@@ -7,10 +7,10 @@ import CTA2 from "@/sections/CTA2";
 export const metadata: Metadata = {
   title: "Delivery Bag Manufacturer in Dubai, UAE | Safco",
   description:
-    "Bulk manufacturer & exporter of insulated food delivery bags, courier bags & medical sample bags to Dubai, UAE. Custom branding. Get a quote today.",
+    "Bulk manufacturer & exporter of insulated paper bags, courier bags & medical sample bags to Dubai, UAE. Custom branding. Get a quote today.",
   keywords: [
     "delivery bag manufacturer Dubai",
-    "food delivery bags Dubai",
+    "paper bags Dubai",
     "courier bags UAE",
     "insulated delivery bags Dubai",
     "custom delivery bags manufacturer",
@@ -30,7 +30,7 @@ const schema = {
       name: " Delivery Bag Manufacturing & Export to Dubai",
       url: "https://www.safco.com/delivery-bag-manufacturer-dubai",
       description:
-        "Bulk manufacturer and exporter of insulated food delivery bags, courier bags and medical sample bags to Dubai, UAE.",
+        "Bulk manufacturer and exporter of insulated paper bags, courier bags and medical sample bags to Dubai, UAE.",
       provider: {
         "@id": "https://www.safco.com/#organization",
       },
@@ -211,7 +211,7 @@ export default function DeliveryBagManufacturerDubaiPage() {
             </div>
             <div>
               <h3 className="text-xl font-bold text-primary mb-2">
-                Food Delivery Bags (Insulated)
+                Paper Bags (Insulated)
               </h3>
               <p className="text-text-secondary leading-relaxed">
                 Purpose-built for cloud kitchens, restaurant chains, and food

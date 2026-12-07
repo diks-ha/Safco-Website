@@ -10,7 +10,9 @@ interface WhatsAppButtonProps {
 }
 
 const WhatsAppButton: React.FC<WhatsAppButtonProps> = ({ productName, productId, className = "" }) => {
-  const phoneNumber = "919667419020";
+  const phoneNumber = "918510063748"; 
+
+
   
   const handleInquiry = () => {
     const baseUrl = window.location.origin + window.location.pathname;

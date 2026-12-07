@@ -21,7 +21,27 @@ export default function ProductsClient() {
       const dynamicData = await getCollections("isLive=true");
       const products = await getProducts();
       setProducts(products);
-      setCollection(dynamicData);
+      setCollection(
+        dynamicData.length > 0
+          ? dynamicData
+          : WEBSITE_CATEGORIES.map((category) => ({
+              id: category.id,
+              name: category.name,
+              title: category.name,
+              slug: category.slug,
+              description: `${category.name} manufactured for food service and retail applications.`,
+              fullDescription: `Explore our range of ${category.name.toLowerCase()} for retail, food service, and business use.`,
+              features: [
+                "Custom Manufacturing",
+                "Bulk Production",
+                "Quality Assurance",
+              ],
+              specs: "",
+              subProducts: [],
+              engineeringImage: category.imgUrl,
+              image: category.imgUrl,
+            })),
+      );
     }
     loadData();
   }, []);
@@ -72,17 +92,17 @@ export default function ProductsClient() {
                   variants={fadeUp}
                   className="text-xl md:text-2xl text-white/70 mb-10 leading-relaxed font-medium"
                 >
-                  Explore our range of custom-manufactured food delivery bags
+                  Explore our range of custom-manufactured paper bags
                   and tote bags, crafted to meet the specific requirements of
                   restaurants, retailers, brands, and businesses.
                 </motion.p>
               </motion.div>
             </div>
           </div>
-          <div className="pl-3 bg-brand-yellow rounded-l-full hidden lg:block  ">
+          <div className="pl-3 bg-brand-yellow rounded-l-full hidden lg:block">
             <Image
-              src="/images/product_page_image.png"
-              alt=""
+              src="/images/product_page_image_v2.png"
+              alt="Safco paper bag packaging"
               width={1000}
               height={500}
               style={{ height: "-webkit-fill-available" }}
@@ -113,7 +133,11 @@ export default function ProductsClient() {
               const filterProdcuts = products.find(
                 (product:any) => product.collectionSlug == collection.slug,
               );
-              const coverImage = filterProdcuts?.assets?.[0] || "";
+              const coverImage =
+                filterProdcuts?.assets?.[0] ||
+                collection.engineeringImage ||
+                collection.image ||
+                "";
 
               return (
                 <motion.div

@@ -47,6 +47,7 @@ export default function MediaPlaceholder({
       {src ? (
         <Image
           fill
+          sizes="(max-width: 1024px) 100vw, 50vw"
           src={src}
           alt={alt}
           className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"

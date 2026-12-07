@@ -212,7 +212,7 @@ export default function CustomDesignEngineeringPage() {
       <Hero2
         badge="Custom Design & Engineering"
         title={heroTitle}
-        description=" Our design and manufacturing team works closely with businesses to create practical, durable and customized food delivery bags and tote bags — from initial requirements and specifications through to final production."
+        description=" Our design and manufacturing team works closely with businesses to create practical, durable and customized paper bags and tote bags — from initial requirements and specifications through to final production."
         whatsappLink={whatsappLink}
         imgUrl="/images/custom_design_solutions.png"
         bulletPoint={[]}

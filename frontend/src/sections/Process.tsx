@@ -63,9 +63,9 @@ export default function Process() {
             initial={{ opacity: 0, scale: 0.9 }}
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
-            className="inline-block px-4 py-1.5 bg-brand-yellow/10 border border-brand-yellow/20 rounded-full mb-6"
+            className="inline-block px-4 py-1.5 bg-[#f5eee8] border border-[#e5d5c6] rounded-full mb-6"
           >
-            <span className="text-[10px] font-black text-brand-yellow uppercase tracking-[0.4em]">
+            <span className="text-[10px] font-black text-[#7a4b2a] uppercase tracking-[0.4em]">
               Operational Pipeline
             </span>
           </motion.div>
@@ -85,7 +85,7 @@ export default function Process() {
             initial={{ width: 0 }}
             whileInView={{ width: "80px" }}
             viewport={{ once: true }}
-            className="h-1 bg-brand-yellow mx-auto rounded-full"
+            className="h-1 bg-[#7a4b2a] mx-auto rounded-full"
           />
         </div>
 
@@ -107,14 +107,14 @@ export default function Process() {
                 className="flex flex-col items-center group text-center lg:items-start lg:text-left"
               >
                 {/* Technical Node */}
-                <div className="w-32 h-32 rounded-[2rem] bg-white border-2 border-yellow-300 flex items-center justify-center mb-10 relative transition-all duration-500 group-hover:border-brand-yellow group-hover:shadow-[0_30px_60px_rgba(0,0,0,0.06)] group-hover:-translate-y-2 group-hover:rotate-6 shadow-sm overflow-hidden bg-gradient-to-br from-white to-gray-50">
+                <div className="w-32 h-32 rounded-[2rem] bg-white border-2 border-[#b08968] flex items-center justify-center mb-10 relative transition-all duration-500 group-hover:border-[#6f4e37] group-hover:shadow-[0_30px_60px_rgba(0,0,0,0.06)] group-hover:-translate-y-2 group-hover:rotate-6 shadow-sm overflow-hidden bg-gradient-to-br from-white to-gray-50">
                   {/* Step Number Backdrop */}
-                  <span className="absolute -bottom-4 -right-4 text-7xl font-black text-gray-50/50 -rotate-12 transition-colors duration-500 group-hover:text-brand-yellow/10">
+                  <span className="absolute -bottom-4 -right-4 text-7xl font-black text-gray-50/50 -rotate-12 transition-colors duration-500 group-hover:text-[rgba(111,78,55,0.1)]">
                     {step.number}
                   </span>
 
                   {/* Icon Node */}
-                  <div className="relative z-10 w-14 h-14 rounded-2xl bg-yellow-300 flex items-center justify-center text-primary/70 group-hover:bg-brand-yellow group-hover:text-primary transition-all duration-500">
+                  <div className="relative z-10 w-14 h-14 rounded-2xl bg-[#8b5e3c] flex items-center justify-center text-white group-hover:bg-[#6f4e37] group-hover:text-white transition-all duration-500">
                     {Array.isArray(step.icon) ? (
                       <div className="relative flex items-center justify-center">
                         {/* Globe */}

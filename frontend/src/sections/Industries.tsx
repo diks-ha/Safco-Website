@@ -29,7 +29,7 @@ const industries: {
   {
     title: "Retail & Fashion",
     description:
-      "Premium, custom-branded food delivery bags and tote bags manufactured for restaurants, retail businesses, and growing brands.",
+      "Premium, custom-branded paper bags and tote bags manufactured for restaurants, retail businesses, and growing brands.",
     icon: <ShieldCheck className="w-8 h-8" />,
     href: "/industries/aviation",
   },
@@ -76,7 +76,7 @@ export default function Industries() {
             viewport={{ once: true }}
             className="text-text-secondary font-medium text-lg leading-relaxed max-w-xl"
           >
-            "Custom food delivery bags and tote bags manufactured for restaurants, retailers, quick commerce and businesses across India."
+            "Custom paper bags and tote bags manufactured for restaurants, retailers, quick commerce and businesses across India."
           </motion.p> */}
         </div>
 

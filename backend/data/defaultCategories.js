@@ -11,7 +11,7 @@ export const WEBSITE_CATEGORIES = [
 export const SUBCATEGORIES_BY_SLUG = {
   'delivery-bags': [
     'Field Executive Delivery Bags',
-    'Food Delivery Bags',
+    'Paper Bags',
     'Phlebotomy / Blood Sample Collection Bags',
   ],
   'tote-bags': [

@@ -92,7 +92,7 @@ export default function ContactClient() {
             </h1>
             <Breadcrumb />
             <p className="text-lg text-white/70 max-w-2xl mx-auto leading-relaxed">
-              Looking for custom food delivery bags or tote bags? Our
+              Looking for custom paper bags or tote bags? Our
               manufacturing team is ready to bring your requirements to life
               with quality, precision, and reliable production.
             </p>
@@ -139,7 +139,7 @@ export default function ContactClient() {
               <h2 className="text-3xl md:text-4xl font-bold text-primary mb-8">
                 Ready to optimize your <br />
                 <span className="text-accent underline decoration-brand-yellow">
-                  Food delivery bags?
+                  Paper bags?
                 </span>
               </h2>
               <div className="space-y-8">

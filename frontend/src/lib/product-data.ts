@@ -21,6 +21,7 @@ export interface ProductCategory {
   specs: string;
   subProducts: SubProduct[];
   // color: string;
+  image?: string;
   engineeringImage?: string;
 }
 export const productData: Record<string, ProductCategory> ={}
@@ -61,7 +62,7 @@ export const productData: Record<string, ProductCategory> ={}
 //       },
       
 //       {
-//         name: "Food Delivery Bags",
+//         name: "Paper Bags",
 //         description:
 //           "Advanced thermal containment solutions for maintaining culinary integrity.",
           
